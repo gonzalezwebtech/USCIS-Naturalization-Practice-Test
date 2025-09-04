@@ -1,0 +1,112 @@
+@charset "UTF-8";
+/* h1 fount */
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@700&display=swap');
+
+/* p font   */
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@500&display=swap');
+
+/* I created a pseudo code so avoid opacity to afact main element    */
+
+body::before{
+  content: "";    
+  background-image: url(img/usabg.jpg);
+  background-repeat: no-repeat;      
+  background-size: cover;
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  opacity: .75;    
+}
+
+main{
+  background-color: white; 
+  width: 60%;
+  position: absolute; 
+  margin-left: 20%;
+  margin-top: 3%;
+  margin-right: 20%;
+  box-shadow: 5px 5px 45px 5px #444;
+  border-radius: 25px;
+  
+  
+}
+
+h1 {
+   position: relative;
+   color: darkblue;
+   font-size: 40px;
+   font-family: 'Inconsolata', monospace;
+   text-align: center;
+   margin-top: 20px;
+   padding-top: 15px;
+   padding-left: 10%;
+   padding-right: 10%;   
+}
+
+h2 {
+    text-align: center;
+   
+    font-family: 'Inconsolata', monospace;
+    font-weight: bolder;
+}
+h3{
+
+  text-align: right;
+  padding-right: 5%;
+  font-size: 15px;
+}
+
+
+p {  
+  position: relative;
+  font-family: 'Roboto Condensed', sans-serif;
+  font-size: 20px;    
+  color: black;
+  text-align: justify;
+  padding-left: 10%;
+  padding-right: 10%; 
+  font-weight: bold;  
+} 
+
+.pic {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 15px;
+    padding-top: 35px;        
+}
+
+
+.questions {
+  color: darkblue;
+  font-size: 17px;
+  font-family: 'Roboto Condensed', sans-serif;
+  padding-left: 5%;
+  padding-right: 5px;
+  text-align: left;
+  padding-bottom: 30px; 
+}
+
+#Answer {
+  color:red;
+}
+
+input {
+ font-size: 17px;
+}
+
+.submit{
+ display: block;
+ margin-left: auto; 
+ margin-right: auto;
+ font-size: 20px;
+ border-radius: 10px;
+}
+
+
+a:link {
+  color: red;
+  text-decoration: none
+}
